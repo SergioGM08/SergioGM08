@@ -19,9 +19,10 @@ Mathematics graduate (Computer Science track) from the Complutense University of
 * **Automation:** Power Automate
 
 ## 📊 Portfolio
-Data analysis and Business Intelligence projects, built end to end with synthetic data.
+Data analysis and Business Intelligence projects, built end to end with synthetic or public data.
 
 * [Fleet availability (GSE)](https://github.com/SergioGM08/disponibilidad-flota-gse): monthly availability of an airport ground-equipment fleet against a 97 % contractual target, with data-quality handling and a Power BI report. **SQL (DuckDB)**, **Python** and **Power BI**.
+* [StockSentinel](https://github.com/SergioGM08/StockSentinel): weekly demand forecasting and a quantile-based ordering policy for a small retailer, tested on real Walmart data (M5). At the same 95 % service level it needs 22-24 % less stock than a simple reorder rule. **Python** (LightGBM, Holt-Winters, rolling-origin backtesting) and **Power BI**.
 
 ## 🎓 Education
 **BSc in Mathematics, Computer Science track** · Complutense University of Madrid
