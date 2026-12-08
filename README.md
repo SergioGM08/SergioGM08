@@ -1,30 +1,43 @@
-# Welcome
-**Student** completing the degree in **Mathematics** in the specialty of **Computer Science** at the Complutense University of Madrid.
+# Hi, I'm Sergio 👋
+
+**Data Analyst** focused on Business Intelligence. I work with **Power BI, SQL and Python** to turn raw data from different systems into reports people actually use, and to automate the manual work behind them.
+
+Mathematics graduate (Computer Science track) from the Complutense University of Madrid.
+
+📍 Madrid, Spain · Open to Data Analyst and BI Analyst roles · [LinkedIn](https://www.linkedin.com/in/sergio-gonz%C3%A1lez-montero-788715303/)
+
+## 💼 Experience
+* **Data Analyst · Cookdata** (Sep 2025 – Jul 2026). Power BI reporting, ETL processes, SQL and Python, and workflow automation with Power Automate.
+* **Fraud Analysis Intern · Bankinter** (Jan 2025 – Aug 2025). Fraud analysis with TIBCO Spotfire and SAS.
 
 ## 🛠 Skills
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.haskell.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Haskell-Logo.svg" alt="haskell" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
+<p align="left"> <a href="https://www.microsoft.com/power-platform/products/power-bi" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="powerbi" width="40" height="40"/> </a> <a href="https://learn.microsoft.com/sql/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="sql" width="40" height="40"/> </a> <a href="https://duckdb.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/duckdb/duckdb-original.svg" alt="duckdb" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.haskell.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Haskell-Logo.svg" alt="haskell" width="40" height="40"/> </a> </p>
+
+* **BI and reporting:** Power BI (DAX, Power Query), TIBCO Spotfire
+* **Data:** SQL, DuckDB, ETL, SAS
+* **Programming:** Python (pandas, scikit-learn), C++, Haskell, MATLAB
+* **Automation:** Power Automate
 
 ## 📊 Portfolio
 Data analysis and Business Intelligence projects, built end to end with synthetic data.
 
 * [Fleet availability (GSE)](https://github.com/SergioGM08/disponibilidad-flota-gse): monthly availability of an airport ground-equipment fleet against a 97 % contractual target, with data-quality handling and a Power BI report. **SQL (DuckDB)**, **Python** and **Power BI**.
 
-## Assignments
-After taking several subjects in my degree, I have acquired a base of different languages, highlighting Python.  
-The latest subjects in which I have used them are:
+## 🎓 Education
+**BSc in Mathematics, Computer Science track** · Complutense University of Madrid
+* [Final degree project (TFG)](https://github.com/SergioGM08/TFG)
+* Coursework:
+  [Declarative programming](https://github.com/SergioGM08/PRDE-22-23) (Haskell, Prolog) ·
+  [Parallel programming](https://github.com/SergioGM08/PRPA-22-23) (Python) ·
+  [Algorithm design](https://github.com/SergioGM08/DIAL-22-23) (C++, Python, Dafny) ·
+  [Computer algebra](https://github.com/SergioGM08/ALCP-23-24) (Python) ·
+  [Computational geometry](https://github.com/SergioGM08/GCOM-23-24) (Python) ·
+  Numerical analysis (MATLAB)
 
-* [Declarative programming:](https://github.com/SergioGM08/PRDE-22-23.git) **Haskel**  and **PROLOG**
-* [Parallel programming:](https://github.com/SergioGM08/PRPA-22-23.git) **Python**
-* [Algorithm design:](https://github.com/SergioGM08/DIAL-22-23.git) **C++**, **Python** and **Dafny**
-* [Computer algebra:](https://github.com/SergioGM08/ALCP-23-24.git) **Python**
-* [Computational geometry:](https://github.com/SergioGM08/GCOM-23-24) **Python**
-* Numerical analysis: **MATLAB**
+**Certifications:** Claude Code 101 (Anthropic Academy, 2026)
 
-## TFG
-* [Trabajo de fin de grado](https://github.com/SergioGM08/TFG)
-
-## Everyday gadgets
-* [Gadgets:](https://github.com/SergioGM08/Gadgets) Simple tools for everyday life. Feel free to download them.
+## 🧰 Everyday gadgets
+* [Gadgets](https://github.com/SergioGM08/Gadgets): simple tools for everyday life. Feel free to download them.
 
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=sergiogm08&label=Profile%20views&color=0e75b6&style=flat" alt="sergiogm08" /> </p>
