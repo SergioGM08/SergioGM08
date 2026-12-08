@@ -26,13 +26,18 @@ Data analysis and Business Intelligence projects, built end to end with syntheti
 ## 🎓 Education
 **BSc in Mathematics, Computer Science track** · Complutense University of Madrid
 * [Final degree project (TFG)](https://github.com/SergioGM08/TFG)
-* Coursework:
-  [Declarative programming](https://github.com/SergioGM08/PRDE-22-23) (Haskell, Prolog) ·
-  [Parallel programming](https://github.com/SergioGM08/PRPA-22-23) (Python) ·
-  [Algorithm design](https://github.com/SergioGM08/DIAL-22-23) (C++, Python, Dafny) ·
-  [Computer algebra](https://github.com/SergioGM08/ALCP-23-24) (Python) ·
-  [Computational geometry](https://github.com/SergioGM08/GCOM-23-24) (Python) ·
-  Numerical analysis (MATLAB)
+
+<details>
+<summary>Coursework</summary>
+
+* [Declarative programming](https://github.com/SergioGM08/PRDE-22-23): Haskell and Prolog
+* [Parallel programming](https://github.com/SergioGM08/PRPA-22-23): Python
+* [Algorithm design](https://github.com/SergioGM08/DIAL-22-23): C++, Python and Dafny
+* [Computer algebra](https://github.com/SergioGM08/ALCP-23-24): Python
+* [Computational geometry](https://github.com/SergioGM08/GCOM-23-24): Python
+* Numerical analysis: MATLAB
+
+</details>
 
 **Certifications:** Claude Code 101 (Anthropic Academy, 2026)
 
