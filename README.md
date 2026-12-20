@@ -23,6 +23,7 @@ Data analysis and Business Intelligence projects, built end to end with syntheti
 
 * [Fleet availability (GSE)](https://github.com/SergioGM08/disponibilidad-flota-gse): monthly availability of an airport ground-equipment fleet against a 97 % contractual target, with data-quality handling and a Power BI report. **SQL (DuckDB)**, **Python** and **Power BI**.
 * [StockSentinel](https://github.com/SergioGM08/StockSentinel): weekly demand forecasting and a quantile-based ordering policy for a small retailer, tested on real Walmart data (M5). At the same 95 % service level it needs 22-24 % less stock than a simple reorder rule. **Python** (LightGBM, Holt-Winters, rolling-origin backtesting) and **Power BI**.
+* [EuroLeague Shot Quality Lab](https://github.com/SergioGM08/euroleague-shot-quality-lab) *(private until its public release)*: expected points (xP) for every EuroLeague shot since 2015-16, Bayesian shrinkage to separate shot selection from shot making, five shooting roles found by clustering, and per-round player forecasts frozen before each game by a daily job (the 80 % range holds 83.6 % of the time, against 77.0 % for a simple baseline). Bilingual Streamlit app. **Python** (GAM, PyMC, Monte Carlo), **GitHub Actions** and **Streamlit**.
 
 ## 🎓 Education
 **BSc in Mathematics, Computer Science track** · Complutense University of Madrid
