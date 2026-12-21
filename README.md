@@ -41,7 +41,10 @@ Data analysis and Business Intelligence projects, built end to end with syntheti
 
 </details>
 
-**Certifications:** Claude Code 101 (Anthropic Academy, 2026)
+**Certifications**
+* Claude Code in Action and Claude Code 101 · Anthropic Academy (2026)
+* Data Visualization with Python (2025) and Data Analysis with Python (2024) · Complutense University of Madrid
+* Introduction to Data Science · Cisco Networking Academy (2024)
 
 ## 🧰 Everyday gadgets
 * [Gadgets](https://github.com/SergioGM08/Gadgets): simple tools for everyday life. Feel free to download them.
