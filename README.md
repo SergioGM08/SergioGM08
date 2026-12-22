@@ -19,10 +19,11 @@ Mathematics graduate (Computer Science track) from the Complutense University of
 * **Automation:** Power Automate
 
 ## 📊 Portfolio
-Data analysis and Business Intelligence projects, built end to end with synthetic or public data.
+End-to-end projects with synthetic or public data, covering the work of a **Data Analyst** (SQL, metrics, data quality), **BI Analyst** (Power BI, DAX), **Data Scientist** (forecasting, machine learning, Bayesian statistics), **Analytics Engineer** (dbt, star schema, data tests) and **Data Engineer** (Python and SQL pipelines, GitHub Actions, Databricks).
 
 * [Fleet availability (GSE)](https://github.com/SergioGM08/disponibilidad-flota-gse): monthly availability of an airport ground-equipment fleet against a 97 % contractual target, with data-quality handling and a Power BI report. **SQL (DuckDB)**, **Python** and **Power BI**.
 * [StockSentinel](https://github.com/SergioGM08/StockSentinel): weekly demand forecasting and a quantile-based ordering policy for a small retailer, tested on real Walmart data (M5). At the same 95 % service level it needs 22-24 % less stock than a simple reorder rule. **Python** (LightGBM, Holt-Winters, rolling-origin backtesting) and **Power BI**.
+* [StockSentinel Analytics](https://github.com/SergioGM08/StockSentinel-Analytics): an extension of StockSentinel that turns over a million real sales lines from an online shop into a weekly order for 981 products, with a reason for every line left out. In a 12-week test with simulated stock and costs, it needs 21 % less stock than a simple reorder rule, with 94.9 % of weeks without stockouts (93.7 % for the rule) and almost the same total cost. **SQL** (dbt, DuckDB, Databricks), **Python** (LightGBM) and **GitHub Actions**.
 * [EuroLeague Shot Quality Lab](https://github.com/SergioGM08/euroleague-shot-quality-lab) · [live app](https://euroleague-shot-quality-lab.streamlit.app/?lang=en): expected points (xP) for every EuroLeague shot since 2015-16, Bayesian shrinkage to separate shot selection from shot making, five shooting roles found by clustering, and per-round player forecasts frozen before each game by a daily job (the 80 % range holds 83.6 % of the time, against 77.0 % for a simple baseline). Bilingual Streamlit app with an LLM scouting assistant that only answers from the data. **Python** (GAM, PyMC, Monte Carlo), **GitHub Actions** and **Streamlit**.
 
 ## 🎓 Education
